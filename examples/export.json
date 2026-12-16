@@ -1,0 +1,25 @@
+{
+  "filters": [
+    {
+      "source": "login.php:42",
+      "filter": "(uid=alice",
+      "input": "alice"
+    },
+    {
+      "source": "search.jsp:17",
+      "filter": "(&(objectClass=person)(cn=*)(uid=*))",
+      "input": "alice",
+      "escaped": false
+    },
+    {
+      "source": "profile.php:88",
+      "filter": "(cn=smith\\5cadmin)",
+      "input": "smith\\admin",
+      "escaped": true
+    },
+    {
+      "source": "api/users.py:120",
+      "filter": "(sAMAccountName=*admin*)"
+    }
+  ]
+}
