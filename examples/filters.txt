@@ -1,0 +1,7 @@
+# Application filters exported from the login and directory search pages
+(&(objectClass=person)(uid=alice))
+(uid=admin)(|(userPassword=*))
+(|(cn=*admin)(mail=*@corp.example))
+(&(objectClass=user)(userPassword=*))
+(uid=carol\29)
+(uid=bob
